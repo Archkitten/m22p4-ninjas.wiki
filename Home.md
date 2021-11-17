@@ -1,6 +1,7 @@
 # Welcome to the m22p4-ninjas wiki!
+### Scrumboard
 What are your Scrum Board likes/challenges?
-Scrum Board has many usuages 
+Scrum Board has many usages 
 Friday Delivery likes/challenges?
 
 How have you started your Scrum Board?  
