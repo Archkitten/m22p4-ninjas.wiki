@@ -1,4 +1,4 @@
-### ## # Welcome to the m22p4-ninjas wiki!
+### Welcome to the m22p4-ninjas wiki!
 What are your Scrum Board likes/challenges?
 Scrum Board has many usuages 
 Friday Delivery likes/challenges?
