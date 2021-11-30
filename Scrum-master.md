@@ -11,6 +11,7 @@ Some challenges are:
 
 Although there aren't many challenges that I face when using Github, I find merging and pulling to be mildly confusing because sometimes you forget to merge with your original data and it gives you an error because of overlapping code. This sometimes irritates me, but overall I'm fine with it.
 
+
 ### Friday Delivery likes/challenges?
 Friday Delivery is when we deliver our week's achievements and submit it for review. This process is basically a check-in if a certain team has finished their tasks that they were assigned to that week. Some of the likes I have are:
 - It keeps us consistently on task
