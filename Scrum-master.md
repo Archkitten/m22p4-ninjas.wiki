@@ -3,10 +3,12 @@ A scrum board has many features that are very beneficial when working collaborat
 - Github pulls and request
 - Scrum Board
 - Issues
+
 Github pulls and requests are an efficient and simple way to allow people can pull and push code from Github. It's very straightforward and allows people to receive code without copying and pasting and sending it through a social network. The second like I have from Github is the idea of the scrum board because it organizes our week-by-week plan about what we are going to do. Lastly, issues is another I enjoyably like because it creates tasks for us to check off and we can also close the issue when we finish the task.
 
 Some challenges are:
 - Merging and pulling can be confusing
+
 Although there aren't many challenges that I face when using Github, I find merging and pulling to be mildly confusing because sometimes you forget to merge with your original data and it gives you an error because of overlapping code. This sometimes irritates me, but overall I'm fine with it.
 
 ### Friday Delivery likes/challenges?
