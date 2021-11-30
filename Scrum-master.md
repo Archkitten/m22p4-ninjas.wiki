@@ -1,7 +1,4 @@
-# Welcome to the m22p4-ninjas wiki!
-### Scrum master Q & A
-
-What are your Scrum Board likes/challenges?
+### What are your Scrum Board likes/challenges?
 A scrum board has many features that are very beneficial when working collaboratively as a team. They could be small from a single commit to something big, like a week's update on a Github's README.md. Some likes that I especially have are:
 - Github pulls and request
 - Scrum Board
@@ -12,11 +9,11 @@ Some challenges I face are:
 - Merging and pulling can be confusing
 Although there aren't many challenges that I face when using Github, I find merging and pulling to be mildly confusing because sometimes you forget to merge with your original data and it gives you an error because of overlapping code. This sometimes irritates me, but overall I'm fine with it.
 
-Friday Delivery likes/challenges?
+### Friday Delivery likes/challenges?
 
 
-How have you started your Scrum Board?  
+### How have you started your Scrum Board?  
 Yes, we have started our Scrum Board and our team name is "Ninjas". 
 Do you know of great examples of Scrum Team Management you have done or have viewed?  
 
-What actions should we take in Tri 2 to get better at management of Issues?
+### What actions should we take in Tri 2 to get better at management of Issues?
