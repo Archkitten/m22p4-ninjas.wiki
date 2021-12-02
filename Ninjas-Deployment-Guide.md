@@ -1,20 +1,130 @@
 # Ninjas Deployment Guide
 
-Did you deploy last Trimester?
-Yes.
+## Q&A
 
-Any success stories?
-Yes, fixed an issue with gunicorn/homesite.
-
-Do you understand need for deployment?
-Deployment allows others to access our project from across the web without needing to build it themselves.
-
-What do you need to get started? AWS or RPi?
-RPi 3
-I should use RPi 4, but RPi 3 works and I'm too stubborn to change it now
-
-How frequently do you plan to update your deployment?
-I plan to update the project at the end of every week, this way it avoids updating into something broken or unfinished.
-
-Do you plan to deploy from multiple branches or forks?
+Did you deploy last Trimester?\
+Yes.\
+\
+Any success stories?\
+Yes, fixed an issue with gunicorn/homesite.\
+\
+Do you understand need for deployment?\
+Deployment allows others to access our project from across the web without needing to build it themselves.\
+\
+What do you need to get started? AWS or RPi?\
+RPi 3\
+I should use RPi 4, but RPi 3 works and I'm too stubborn to change it now\
+\
+How frequently do you plan to update your deployment?\
+I plan to update the project at the end of every week, this way it avoids updating into something broken or unfinished.\
+\
+Do you plan to deploy from multiple branches or forks?\
 I plan to, but it's something I'll need to learn how to do.
+
+## Initial Setup
+
+### Resources Needed
+* Raspberry Pi 3 or higher
+* HTMI Cable
+* External Monitor
+* Keyboard and Mouse
+* Ethernet Cable or WiFi USB
+
+### Step 1: Raspberry Pi Necessary Packages
+**Installing Java Development Kit and Maven**\
+`sudo apt install default-jdk`\
+`sudo apt install maven`
+
+### Step 2: Import Project from GitHub
+`cd dev`\
+`git clone (repository link)`\
+Repository Link is gotten from **GitHub Main Page > Code > HTTPS > Copy to clipboard**\
+Example: `git clone https://github.com/Archkitten/m22p1-weenies.git`
+
+### Step 3: Maven Build
+`cd (repository name)`\
+`mvn clean install`\
+This will create a .jar file, usually located in **/(repository name)/target/(filename).jar**\
+The file path will be used in Step 4.\
+Running the project manually, this is optional and only for testing if the import succeeded or not: `mvn spring-boot:run`
+
+### Step 4: Creating a service file for the project
+**This is like making a script that runs the project for you, instead of manually running it each time.**\
+`cd /etc/systemd/system`\
+`sudo nano (service name, probably your repository name).service`\
+Type or copy-paste into (service name).service:
+```
+[Unit]
+Description=Java
+After=network.target
+
+[Service]
+User=(system administrator)
+Restart=always
+ExecStart=java -jar (file path of .jar file)
+
+[Install]
+WantedBy=multi-user.target
+```
+Example of (system administrator): `pi`\
+Example of (file path of .jar file): `/home/pi/dev/m22p1-weenies/target/csa-0.0.1-SNAPSHOT.jar`
+
+### Step 5: Enable service file
+**systemctl enable will allow the service file to run upon startup, in case the Raspberry Pi ever goes down.**\
+`sudo systemctl start (service name)`\
+Checking to see if your service succeeded: `systemctl status (service name)`\
+If service failed: `systemctl daemon-reload` `sudo systemctl stop (service name)` Then fix the error and try again.\
+`sudo systemctl enable (service name)`
+
+### Step 6: Nginx, Optional
+**Normally your service file uses tomcat to startup, but Nginx is more stable so...**\
+`cd /etc/nginx/sites-available`\
+`sudo nano (nginx file, probably same as service name)`\
+Type or copy-paste into (nginx file):
+```
+server {
+    listen 80;
+    server_name csa.(repository name).cf;
+
+    location / {
+        proxy_pass http://localhost:8080;
+    }
+}
+```
+Example of (repository name): `weenies`\
+Check to make sure file has no errors:\
+`sudo ln -s /etc/nginx/sites-available/nighthawk_csa /etc/nginx/sites-enabled`\
+`sudo nginx -t`\
+If there are no errors, restart Nginx:\
+`sudo systemctl restart nginx`
+
+### Step 7: Port Forwarding
+**The process is different for everyone depending on router type.**
+1. Enter Router IP address in search bar, then log in
+1. Go to port forwarding section
+1. Map to port 8080
+
+## Updating Project
+
+### Manual Updating:
+`sudo systemctl disable (service name)`\
+`sudo systemctl stop (service name)`\
+`cd ~/dev/(repository name)`\
+`git pull`\
+`mvn clean install`\
+`sudo systemctl start (service name)`\
+`sudo systemctl enable (service name)`
+
+### Script:
+```
+#!/bin/bash
+sudo systemctl disable (service name)
+sudo systemctl stop (service name)
+cd ~/dev/(repository name)
+git pull
+mvn clean install
+sudo systemctl start (service name)
+sudo systemctl enable (service name)
+```
+Make script executable:\
+`sudo chmod +x (script filename).sh`
