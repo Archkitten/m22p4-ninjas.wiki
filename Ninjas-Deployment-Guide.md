@@ -50,13 +50,75 @@ Example: `git clone https://github.com/Archkitten/m22p4-ninjas.git`
 `virtualenv -p /usr/bin/python3 (homesite name, probably your repository name)`\
 `source (homesite name)/bin/activate`\
 `pip install gunicorn`\
-`pip install -r requirements.txt`
+`pip install -r requirements.txt`\
+Running project manually, for testing purposes: `(homesite name)/bin/gunicorn --bind 0.0.0.0:5000 main:app`\
+`deactivate`\
 
-### Step 4: Port Forwarding
+### Step 4: Creating a service file for the project
+**This is like making a script that runs the project for you, instead of manually running it each time.**\
+`cd /etc/systemd/system`\
+`sudo nano (service name, probably your repository name).service`\
+Type or copy-paste into (service name).service:
+```
+[Unit]
+Description=Gunicorn instance to serve homesite web project
+After=network.target
+
+[Service]
+User=(system administrator)
+Group=www-data
+WorkingDirectory=(file path of repository)
+Environment="PATH=(file path of repository)/homesite/bin"
+ExecStart=(file path of repository)/homesite/bin/gunicorn --workers 3 --bind unix:homesite.sock -m 007 main:app
+
+[Install]
+WantedBy=multi-user.target
+```
+Example of (system administrator): `pi`\
+Example of (file path of repository): `/home/pi/dev/m22p4-ninjas`
+
+### Step 5: Enable service file
+**systemctl enable will allow the service file to run upon startup, in case the Raspberry Pi ever goes down.**\
+`sudo systemctl start (service name)`\
+Checking to see if your service succeeded: `systemctl status (service name)`\
+If service failed: `systemctl daemon-reload` `sudo systemctl stop (service name)` Then fix the error and try again.\
+`sudo systemctl enable (service name)`
+
+### Step 6: Nginx, Optional
+**Normally your service file uses tomcat to startup, but Nginx is more stable so...**\
+`cd /etc/nginx/sites-available`\
+`sudo nano (nginx file, probably same as homesite name)`\
+Type or copy-paste into (nginx file):
+```
+server {
+    listen 80;
+    listen [::]:80;
+    server_name idea.(repository name).com;
+
+    location / {
+        include proxy_params;
+        proxy_pass http://unix:/(file path of repository)/(homesite name).sock;
+    }
+}
+```
+Example of (repository name): `ninjas`\
+Check to make sure file has no errors:\
+`sudo ln -s /etc/nginx/sites-available/(homesite name) /etc/nginx/sites-enabled`\
+`sudo nginx -t`\
+If there are no errors, restart Nginx:\
+`sudo systemctl restart nginx`
+
+### Step 7: Port Forwarding
 **The process is different for everyone depending on router type.**
 1. Enter Router IP address in search bar, then log in
 1. Go to port forwarding section
 1. Map to port 5000
+
+### Step 8: VNC, Optional
+**This has nothing to do with the project, but will allow you to remotely connect to your Raspberry Pi without needing an external monitor and keyboard in the future.**
+1. Start VNC Server on your Raspberry Pi
+1. Install VNC Viewer on whatever device you wish
+1. Create a VNC account, connect by using the account credentials of the Raspberry Pi
 
 ## Updating Project
 
