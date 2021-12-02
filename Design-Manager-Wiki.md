@@ -1,7 +1,7 @@
 ## NOTES FROM BIRDS OF A FEATHER:
 Need to extend layout.html, not navbar\
 Use given code, then build off of that: (https://github.com/nighthawkcoders/nighthawk_csp/blob/master/templates/layout.html)\
-{% block content %}: content is a variable; use it to override layout\
+\{% block content %}: content is a variable; use it to override layout
 * Keep bootstrap, navbar, but override colors, body, etc.
 
 Create document to describe layout, keep in wiki and share with teammates\ 
