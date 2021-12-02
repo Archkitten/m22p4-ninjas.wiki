@@ -121,7 +121,7 @@ If there are no errors, restart Nginx:\
 
 ## Updating Project
 
-### Script:
+### Script, outdated:
 ```
 #!/bin/bash
 cd ~/dev/(repository name)
