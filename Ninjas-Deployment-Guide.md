@@ -43,12 +43,12 @@ I plan to, but it's something I'll need to learn how to do.
 Repository Link is gotten from **GitHub Main Page > Code > HTTPS > Copy to clipboard**\
 Example: `git clone https://github.com/Archkitten/m22p4-ninjas.git`
 
-### Step 3: Maven Build
+### Step 3: Virtual Enviornment
 `cd (repository name)`\
-`mvn clean install`\
-This will create a .jar file, usually located in **/(repository name)/target/(filename).jar**\
-The file path will be used in Step 4.\
-Running the project manually, this is optional and only for testing if the import succeeded or not: `mvn spring-boot:run`
+`virtualenv -p /usr/bin/python3 (homesite name, probably your repository name)`\
+`source (homesite name)/bin/activate`\
+`pip install gunicorn`\
+`pip install -r requirements.txt`
 
 ### Step 4: Creating a service file for the project
 **This is like making a script that runs the project for you, instead of manually running it each time.**\
