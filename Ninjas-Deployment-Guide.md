@@ -1,7 +1,7 @@
 # Ninjas Deployment Guide
 
 Site is located at [76.88.115.31:5000](http://76.88.115.31:5000). I'll eventually get it to work with https...\
-Freenom.com doesn't let me create an account and also says everything is unavailable so ¯\_(ツ)_/¯
+Freenom.com doesn't let me create an account and also says everything is unavailable so ¯\textbackslash_(ツ)_/¯
 
 ## Q&A
 
