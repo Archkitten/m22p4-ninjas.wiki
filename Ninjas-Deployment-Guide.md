@@ -1,7 +1,6 @@
 # Ninjas Deployment Guide
 
 Site is located at [76.88.115.31:5000](http://76.88.115.31:5000). I'll eventually get it to work with https...\
-I'll add service file and nginx soon, it's already done for [CSA](https://github.com/Archkitten/m22p1-weenies/wiki/Weenies-Deployment-Guide).\
 Freenom.com doesn't let me create an account and also says everything is unavailable so ¯\\_(ツ)\_/¯
 
 ## Q&A
