@@ -27,6 +27,9 @@ I believe that a deadline can impact someone's focus and interest in a subject. 
 Yes, we have started our Scrum Board and our team name is "Ninjas". We didn't really have a special name for our team because there wasn't a name that came off the top of our heads that was unique and appealing. Therefore, we just picked something plain and simple. We then decided to first create a scrum board with issues that we needed to complete on Week 0. Afterward, I updated our README.md with each person's full name, github ID, scrumboard, issues, commits, and a link to their profile. This can ensure that if anyone is looking for what a specific person has done, they could click on the link that would provide that information.
 
 ### Do you know of great examples of Scrum Team Management you have done or have viewed?  
-There are numerous examples of where a team works together and result in creating a fabulous project due to their collaboration. IN I have already started this trimester. As a team, we first discusses different ideas about our website that we could work on. Since our newly formed group was formed different members from the previous trimester,  and can contribute efforts when we discuss our ideas
+There are numerous examples of where a team works together and result in creating a fabulous project due to their collaboration. As a team, we first discusses different ideas about our website that we could work on. Since our newly formed group was formed different members from the previous trimester, we have contributed our ideas and efforts to create a new project.
 
 ### What actions should we take in Tri 2 to get better at management of Issues?
+In Tri 2 we should take measures to organize our issues with labels and assignees so they're easier to read and understand who it may be assigned too. We can also put it into our scrum board for better organization.
+
+
