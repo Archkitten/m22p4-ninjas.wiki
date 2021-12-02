@@ -1,6 +1,6 @@
 # Ninjas Deployment Guide
 
-Site is located at [76.88.115.31:5000](http://76.88.115.31). I'll eventually get it to work with https...
+Site is located at [76.88.115.31:5000](http://76.88.115.31:5000). I'll eventually get it to work with https...
 
 ## Q&A
 
