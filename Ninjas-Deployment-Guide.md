@@ -33,15 +33,15 @@ I plan to, but it's something I'll need to learn how to do.
 * Ethernet Cable or WiFi USB
 
 ### Step 1: Raspberry Pi Necessary Packages
-**Installing Java Development Kit and Maven**\
-`sudo apt install default-jdk`\
-`sudo apt install maven`
+`sudo apt install python3-pip nginx`\
+`sudo pip3 install virtualenv`\
+`sudo apt-get install libatlas-base-dev` <-- Fixed an issue with gunicorn/homesite
 
 ### Step 2: Import Project from GitHub
 `cd dev`\
 `git clone (repository link)`\
 Repository Link is gotten from **GitHub Main Page > Code > HTTPS > Copy to clipboard**\
-Example: `git clone https://github.com/Archkitten/m22p1-weenies.git`
+Example: `git clone https://github.com/Archkitten/m22p4-ninjas.git`
 
 ### Step 3: Maven Build
 `cd (repository name)`\
