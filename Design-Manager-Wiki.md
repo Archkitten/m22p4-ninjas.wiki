@@ -14,3 +14,5 @@ Create document to describe layout, keep in wiki and share with teammates
 * Something that triggers an event and changes your mode, and persists across page changes
 * Website should have multiple color themes: primary, secondary
 * Use local storage to preserve theme change in website
+
+THEME IDEA: Daytime background to nighttime background
