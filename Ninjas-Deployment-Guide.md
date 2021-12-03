@@ -121,14 +121,17 @@ If there are no errors, restart Nginx:\
 
 ## Updating Project
 
-### Script, outdated:
+### Script:
 ```
 #!/bin/bash
+sudo systemctl disable (homesite name).service
+sudo systemctl stop (homesite name).service
 cd ~/dev/(repository name)
 git pull
 source (homesite name)/bin/activate
 pip install -r requirements.txt
-(homesite name)/bin/gunicorn --bind 0.0.0.0:5000 main:app
+sudo systemctl start (homesite name).service
+sudo systemctl enable (homesite name).service
 ```
 Make script executable:\
 `sudo chmod +x (script filename).sh`
