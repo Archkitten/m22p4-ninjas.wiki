@@ -19,7 +19,7 @@ RPi 3\
 I should use RPi 4, but RPi 3 works and I'm too stubborn to change it now\
 \
 **How frequently do you plan to update your deployment?**\
-I plan to update the project at the end of every week, this way it avoids updating into something broken or unfinished.\
+I plan to update the project every Thursday at 9:00 PM.\
 \
 **Do you plan to deploy from multiple branches or forks?**\
 I plan to, but it's something I'll need to learn how to do.
