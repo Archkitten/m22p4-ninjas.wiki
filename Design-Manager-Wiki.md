@@ -6,8 +6,8 @@ Use given code, then build off of that: (https://github.com/nighthawkcoders/nigh
 * Keep bootstrap, navbar, but override colors, body, etc.
 
 Create document to describe layout, keep in wiki and share with teammates
-[Padlet Visual](https://padlet.com/cwang0207/wfrngs2c1mvj5jjq)
-**Create blueprint directory: goal** (so that not everyone will be editing the main.py, avoid merge conflict)
+\[Padlet Visual](https://padlet.com/cwang0207/wfrngs2c1mvj5jjq)
+\**Create blueprint directory: goal** (so that not everyone will be editing the main.py, avoid merge conflict)
 
 2 themes in website
 * Ex: greenscale and grayscale, light mode and dark mode
