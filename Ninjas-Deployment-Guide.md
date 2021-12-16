@@ -115,7 +115,7 @@ If there are no errors, restart Nginx:\
 **The process is different for everyone depending on router type.**
 1. Enter Router IP address in search bar, then log in
 1. Go to port forwarding section
-1. Map to port 5000
+1. Allow ports 80 and 443. This will allow nginx and ssl (https).
 
 ### Step 8: Certbot
 Install Snapd, similar to apt:\
@@ -157,3 +157,14 @@ sudo systemctl enable (homesite name).service
 ```
 Make script executable:\
 `sudo chmod +x (script filename).sh`
+
+### Renew Certificate:
+Get Certificates using Certbot:\
+`sudo certbot --nginx`\
+Question 1: Which names would you like to activate HTTPS for?\
+Enter to select all, type a number to select one, type 'c' to cancel procedure.\
+Question 2: What would you like to do?\
+Type '1' to refresh certificate, type '2' to renew and replace the certificate (option 2 has a max of 5 per week).\
+Question 3: Please choose whether or not to redirect HTTP traffic to HTTPS, removing HTTP access.\
+If this question appears, type '1' if http access is still allowed, type '2' if you want the website to only allow https (recommended).\
+Create a backup of the nginx file before selecting option 2.
