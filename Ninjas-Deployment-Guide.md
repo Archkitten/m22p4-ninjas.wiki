@@ -161,10 +161,12 @@ Make script executable:\
 ### Renew Certificate:
 Get Certificates using Certbot:\
 `sudo certbot --nginx`\
-Question 1: Which names would you like to activate HTTPS for?\
+Question 1: Which names would you like to activate HTTPS for?
 * Enter to select all, type a number to select one, type 'c' to cancel procedure.
-Question 2: What would you like to do?\
+
+Question 2: What would you like to do?
 * Type '1' to refresh certificate, type '2' to renew and replace the certificate (option 2 has a max of 5 per week).
-Question 3: Please choose whether or not to redirect HTTP traffic to HTTPS, removing HTTP access.\
+
+Question 3: Please choose whether or not to redirect HTTP traffic to HTTPS, removing HTTP access.
 * If this question appears, type '1' if http access is still allowed, type '2' if you want the website to only allow https (recommended).
 * Create a backup of the nginx file before selecting option 2.
