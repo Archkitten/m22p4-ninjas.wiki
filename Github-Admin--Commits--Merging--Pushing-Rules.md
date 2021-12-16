@@ -2,7 +2,7 @@ We have made a .gitignore file to ignore the files like .idea. We have a readme.
 
 Ninjas Contributing Guidelines
 	To work on the github members must use the branching pull requests. To use this at the bottom right of intellij click on the main branch button.
-After clicking this, create a new branch and label it after your name. This will be where you work on almost a separate repository away from the main. Things will not get messed up like this. Once you are done working you can go into github, click on your own branch and create a pull request. The github admin will then decide whether or not to accept and merge the members branch into main.
+After clicking this, create a new branch and label it after your name. This will be where you work on almost a separate repository away from the main. Things will not get messed up like this. Once you are done working you can go into github, click on your own branch push it up to the github. The github admin will then decide whether or not to accept and merge the members branch into main. Leave accepting the requests to the github admin.
 
 Have pushes up and done by 8 PM the night before due dates
  
