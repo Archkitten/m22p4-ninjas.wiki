@@ -1,8 +1,8 @@
 1. Binary/Hexadecimal, Bit, Nibble, Byte: Binary is 0's and 1's used to represent a number. hexadecimal is a 16 symbol system using 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F. A bit is one 1 or 0. A nibble is 4 bits. A byte is 8 bits
-2. Data, Data Abstraction: Data is information on something 
-3. Lossless/Lossy Compression
-4. Metadata
-5. Computer Network, Parallel/Distributed computing
+2. Data, Data Abstraction: Data is information on something and data abstraction is making data smaller into a simpler way of showing the whole. For example taking a lot of info and only providing the important stuff
+3. Lossless/Lossy Compression: Lossless compresses the file to make it smaller while Lossy removes data from the file
+4. Metadata: Meta data is data on other data. For example data about a picture like the photographer and the time it was taken
+5. Computer Network, Parallel/Distributed computing: A computer network is a group of computers that work together to do tasks. Parallel computing uses mutiple processors to do one task while distributed uses multiple devices to do all tasks
 6. Protocol, TCP/IP, HTTP, GET, POST
 7. Library, Dependencies, Import
 8. Web API, REST, FETCH, Async, Request, Response
