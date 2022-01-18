@@ -7,6 +7,7 @@
 ### OOP, Class, Attribute, Method, Object
 ## Connor
 ### Lossless/Lossy Compression
+hel
 ### Library, Dependencies, Import
 ### Code Sequence, Procedures/Function, Procedural Abstraction
 ### MVC
