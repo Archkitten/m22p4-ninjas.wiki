@@ -4,7 +4,7 @@
 4. Metadata: Meta data is data on other data. For example data about a picture like the photographer and the time it was taken
 5. Computer Network, Parallel/Distributed computing: A computer network is a group of computers that work together to do tasks. Parallel computing uses mutiple processors to do one task while distributed uses multiple devices to do all tasks
 6. Protocol, TCP/IP, HTTP, GET, POST: TCP (Transmission Control Protocol) Transfers data through the internet using the address found by the internet protocol (IP) HTTP is Hypertext transfer protocol and helps us view, exchange, and fetch data  on the internet. GET gets the information from somewhere, GET could be used in a API to get the information from a rapidAPI. POST does the opposite and pushes something out.
-7. Library, Dependencies, Import: Libraries Dependencies
+7. Library, Dependencies, Import: Libraries are sets of functions so people don't have to keep writing the same code over and over but instead they can just reference what has already been made Dependencies are needed libraries or pieces of code used for a line of code. Import allows you to reference another python file or function in the file you are working on.
 8. Web API, REST, FETCH, Async, Request, Response
 9. Blueprints
 10. MVC
