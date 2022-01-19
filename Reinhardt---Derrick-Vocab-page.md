@@ -14,7 +14,7 @@ async function getcovid() {
             }
         }) 
 ``` 
-POST does the opposite and pushes something out.
+   POST does the opposite and pushes something out.
 7. Library, Dependencies, Import: Libraries are sets of functions so people don't have to keep writing the same code over and over but instead they can just reference what has already been made Dependencies are needed libraries or pieces of code used for a line of code. Import allows you to reference another python file or function in the file you are working on.
 8. Web API, REST, FETCH, Async, Request, Response
 9. Blueprints
