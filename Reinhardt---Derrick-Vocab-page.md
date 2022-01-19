@@ -1,1 +1,31 @@
-d
+1. Binary/Hexadecimal, Bit, Nibble, Byte: Binary is 0's and 1's used to represent a number. hexadecimal is a 16 symbol system using 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F. A bit is one 1 or 0. A nibble is 4 bits. A byte is 8 bits
+2. Data, Data Abstraction: Data is information on something and data abstraction is making data smaller into a simpler way of showing the whole. For example taking a lot of info and only providing the important stuff
+3. Lossless/Lossy Compression: Lossless compresses the file to make it smaller while Lossy removes data from the file
+4. Metadata: Meta data is data on other data. For example data about a picture like the photographer and the time it was taken
+5. Computer Network, Parallel/Distributed computing: A computer network is a group of computers that work together to do tasks. Parallel computing uses mutiple processors to do one task while distributed uses multiple devices to do all tasks
+6. Protocol, TCP/IP, HTTP, GET, POST
+7. Library, Dependencies, Import
+8. Web API, REST, FETCH, Async, Request, Response: API stands for Application Program Interface
+  - Web API: a framework that helps create and develop HTTP and accesses web using HTTP protocol
+  - REST: a framework based off werkzeug to build Restful API
+  - FETCH: a JavaScript interface for accessing HTTP pipeline, such as requests and responses
+  - Async: CRUD Database, MVC, used as a foundation for multiple Python asynchronous frameworks that provide network and web-servers, database connection 
+           libraries, and more
+  - Request: Use GET request,
+  - Response: 
+9. Blueprints: 
+10. MVC: Stands for Model-View-Control,
+11. Code Sequence, Procedures/Functions, Procedural Abstraction:
+  - Code Sequence:
+  - Procedures/Functions: Steps: Determine the parameters, Name the prcedure,  Write the procedure
+  - Procedues Abstraction:
+12. OOP, Class, Attribute, Method, Object
+  - OOP: Object-Oriented Programming
+  - Class: Data and Functions
+  - Attribute:
+  - Method:
+  - Object:
+13. CRUD: (Create, Read, Update, Delete),
+14. Sort, Search-Linear/Binary:
+  - Sort: For the efficiency of other algorithms that require organized data, order a list or database.
+  - Search-Linear/Binary: Identifies a middle number, and splits the list of numbers into 2 bounds.
