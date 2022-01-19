@@ -9,10 +9,13 @@
 ### Lossless/Lossy Compression
 Compression is the process of reducing file sizes and changing attributes of an image or audio file, which include file type, resolution, dimensions, and bit depth. In lossless compression, file sizes are reduced without changing the quality, and can be restored to their original size without a loss of quality. By contrast, lossy compression removes data while reducing file size. ".png" is a lossless compression type, and ".jpeg" is lossy.
 ### Library, Dependencies, Import
-
+A library uses existing code to improve the easy and efficiency of coding. It is a collection of precompiled routines (called modules and stored in object format) that a program can use. A dependency is a specific library that a line of code references directly in an application (this is called importing).
 ### Code Sequence, Procedures/Function, Procedural Abstraction
+A sequence in code just means that there is a logical order in which commands are executed in code in order to complete a desired task. A procedure (AKA function) in code is a set of coded instructions that informs a computer how to run a program. Procedural abstraction is knowing what a procedure does and how to implement it without knowing all the details of how the procedure works.
 ### MVC
+MVC stands for Model, View, Control. MVC is a way to organize code with the idea that each code section has a unique purpose. Model code holds raw data or defines essential components of an application. View code is what the user sees and interacts with. Control code is the brains of 
 ### Sort, Search-Linear/Binary
+A linear search involves searching every list element individually until the item is found. Binary search involves recursively finding the middle element in each list. We can eliminate the half that does not include the desired element. The process repeats until the middle element matches the desired element. This proceess requires sorted data (meaning data is is order). 
 ## David
 ### Binary/Hexadecimal, Bit, Nibble, Byte
 Binary and hexadecimal are both numbers used by computers to store data. A binary digit, or bit , is the smallest unit of data in computing. It is represented by a 0 or a 1. Hexadecimal is a base 16 system used to simplify how binary is represented. This means an 8-bit binary number can be written using only two different hex digits - one hex digit for each nibble. A nibble is four binary digits or half of an eight-bit byte. A nibble can be conveniently represented by one hexadecimal digit. A byte is the basic unit of information in computer storage and processing. A byte consists of 8 adjacent binary digits (bits), each of which consists of a 0 or 1.
