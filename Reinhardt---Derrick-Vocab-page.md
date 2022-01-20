@@ -2,7 +2,8 @@
 2. Data, Data Abstraction: Data is information on something and data abstraction is making data smaller into a simpler way of showing the whole. For example taking a lot of info and only providing the important stuff
 3. Lossless/Lossy Compression: Lossless compresses the file to make it smaller while Lossy removes data from the file
 4. Metadata: Meta data is data on other data. For example data about a picture like the photographer and the time it was taken
-5. Computer Network, Parallel/Distributed computing: A computer network is a group of computers that work together to do tasks. Parallel computing uses mutiple processors to do one task while distributed uses multiple devices to do all tasks
+![](https://124135-361502-raikfcquaxqncofqfm.stackpathdns.com/asset/img/banners/kb/data-glossary/metadata_v2.png)
+5. Computer Network, Parallel/Distributed computing: A computer network is a group of computers that work together to do tasks. Parallel computing uses mutiple processors to do one task while distributed uses multiple devices to do all tasks![](https://www.oreilly.com/library/view/distributed-computing-in/9781787126992/assets/e1153739-f551-4f1f-a44a-8effcd193099.png)
 6. Protocol, TCP/IP, HTTP, GET, POST:Protocol is a set of rules computers follow that describes how data is transmitted between devices TCP (Transmission Control Protocol) Transfers data through the internet using the address found by the internet protocol (IP) HTTP is Hypertext transfer protocol and helps us view, exchange, and fetch data  on the internet. GET gets the information from somewhere, GET could be used in a API to get the information from a rapidAPI.(Below is code used to get the covid informtion in the covid api on Reinhardt's page)
 ```
 
