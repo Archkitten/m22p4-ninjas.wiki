@@ -42,6 +42,7 @@ MVC stands for Model, View, Controller. MVC is a way to organize code with the i
 ![](https://media.geeksforgeeks.org/wp-content/uploads/MVC-Design-Pattern.png)
 ### Sort, Search-Linear/Binary
 A linear search involves searching every list element individually until the item is found. Binary search involves recursively finding the middle element in each list. We can eliminate the half that does not include the desired element. The process repeats until the middle element matches the desired element. This proceess requires sorted data (meaning data is is order). 
+![](https://i2.wp.com/algorithms.tutorialhorizon.com/files/2019/08/Linear-Search-VS-Binary-Search.png?resize=548%2C462&ssl=1)
 ## David
 ### Binary/Hexadecimal, Bit, Nibble, Byte
 Binary and hexadecimal are both numbers used by computers to store data. A binary digit, or bit , is the smallest unit of data in computing. It is represented by a 0 or a 1. Hexadecimal is a base 16 system used to simplify how binary is represented. This means an 8-bit binary number can be written using only two different hex digits - one hex digit for each nibble. A nibble is four binary digits or half of an eight-bit byte. A nibble can be conveniently represented by one hexadecimal digit. A byte is the basic unit of information in computer storage and processing. A byte consists of 8 adjacent binary digits (bits), each of which consists of a 0 or 1.
