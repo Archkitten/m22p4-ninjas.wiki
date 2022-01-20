@@ -1,4 +1,26 @@
-1. Binary/Hexadecimal, Bit, Nibble, Byte: Binary is 0's and 1's used to represent a number. hexadecimal is a 16 symbol system using 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F. A bit is one 1 or 0. A nibble is 4 bits. A byte is 8 bits
+1. Binary/Hexadecimal, Bit, Nibble, Byte: Binary is 0's and 1's used to represent a number. hexadecimal is a 16 symbol system using 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F. A bit is one 1 or 0. A nibble is 4 bits. A byte is 8 bits(Below gets the biary string using the value of the bits)
+```
+function getBits() {
+        let bits = "";
+        for(let i = 0; i < BITS; i++) {
+            bits = bits + document.getElementById('digit' + i).value;
+        }
+        return bits;
+    }
+    function getBits2() {
+        let bits = "";
+        for(let i = 0; i < 2*BITS; i++) {
+            bits = bits + document.getElementById('digit2' + i).value;
+        }
+        return bits;
+    }
+    function getBits3() {
+        let bits = "";
+        for(let i = 0; i < 3*BITS; i++) {
+            bits = bits + document.getElementById('digit3' + i).value;
+        }
+        return bits;
+```
 2. Data, Data Abstraction: Data is information on something and data abstraction is making data smaller into a simpler way of showing the whole. For example taking a lot of info and only providing the important stuff
 3. Lossless/Lossy Compression: Lossless compresses the file to make it smaller while Lossy removes data from the file
 4. Metadata: Meta data is data on other data. For example data about a picture like the photographer and the time it was taken
@@ -52,11 +74,31 @@ app_crud = Blueprint('crud', __name__,
     website.
 11. Code Sequence, Procedures/Functions, Procedural Abstraction:
   - Code Sequence: Carry out operations with several phases by changing the sequence in which commands are performed.
-  - Procedures/Functions: Steps: Determine the parameters, Name the procedure, Write the procedure.
+  - Procedures/Functions: Steps: Determine the parameters, Name the procedure, Write the procedure.(Below is the tester function used to 
+```
+def is_palindrome(self):
+        c = self._az09
+        # Run loop from 0 to len/2 of string (middle is exit point)
+        tests = int(len(c) / 2)
+        for i in range(0, tests):
+            front = c[i];
+            back = c[len(c) - i - 1]
+            if front.lower() == back.lower():
+                self.logger(front, back, True)
+                self._tests += 1
+            else:
+                self.logger(front, back, False)
+                return
+        self._is_a_palindrome = True
+        return
+```
   - Procedures Abstraction: Data that is separated and simplified from its original source.
 12. OOP, Class, Attribute, Method, Object
   - OOP: Object-Oriented Programming, consists of both data and code, and is based on classes.
   - Class: Data and Functions, a template for constructing objects and adding functions or attributes to them.
+```
+class Palindrome:
+```
   - Attribute: A variable that can be set to different values.
   - Method: A process for defining the objects that make up a class.
   - Object: A section of code to which classes and attributes can be given in order to conduct operations.
