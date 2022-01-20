@@ -1,7 +1,11 @@
 # Arch Connor David Terms Page
 ## Arch
 ### Computer Network, Parallel/Distributed computing
+Computer Network - Connected with Routers, Modems, Switches, and End Devices.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpS8p-bTALlpw9JzbB_XHo3IwtDemAPkAeQw&usqp=CAU)
+Parallel Computing - Solving algorithms using smaller computations running at the same time.
+Distributed Computing - 
+
 ### Protocol, TCP/IP, HTML, GET, POST
 ### Web API, REST, FETCH, Async, Request, Response
 ### Blueprints
