@@ -16,7 +16,20 @@ async function getcovid() {
 ```
    POST does the opposite and pushes something out.
 
-7. Library, Dependencies, Import: Libraries are sets of functions so people don't have to keep writing the same code over and over but instead they can just reference what has already been made Dependencies are needed libraries or pieces of code used for a line of code. Import allows you to reference another python file or function in the file you are working on.
+7. Library, Dependencies, Import: Libraries are sets of functions so people don't have to keep writing the same code over and over but instead they can just reference what has already been made Dependencies are needed libraries or pieces of code used for a line of code. Import allows you to reference another python file or function in the file you are working on. (Below are the imports used in main.py)
+```
+# import "packages" from flask
+from datetime import datetime
+from flask import Flask, render_template, request
+from image import image_data
+from pathlib import \
+    Path  # https://medium.com/@ageitgey/python-3-quick-tip-the-easy-way-to-deal-with-file-paths-on-windows-mac-and-linux-11a072b58d5f
+import http.client
+import requests
+import json
+import random
+from crud.app_crud import app_crud
+```
 8. Web API, REST, FETCH, Async, Request, Response: API stands for Application Program Interface
   - Web API: a framework that helps create and develop HTTP and accesses the web using HTTP protocol
   - REST: a framework based on werkzeug to build Restful API
