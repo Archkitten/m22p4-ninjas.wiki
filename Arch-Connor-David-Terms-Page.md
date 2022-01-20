@@ -10,6 +10,7 @@
 Compression is the process of reducing file sizes and changing attributes of an image or audio file, which include file type, resolution, dimensions, and bit depth. In lossless compression, file sizes are reduced without changing the quality, and can be restored to their original size without a loss of quality. By contrast, lossy compression removes data while reducing file size. ".png" is a lossless compression type, and ".jpeg" is lossy.
 ### Library, Dependencies, Import
 A library uses existing code to improve the easy and efficiency of coding. It is a collection of precompiled routines (called modules and stored in object format) that a program can use. A dependency is a specific library that a line of code references directly in an application (this is called importing).
+
 ### Code Sequence, Procedures/Function, Procedural Abstraction
 A sequence in code just means that there is a logical order in which commands are executed in code in order to complete a desired task. A procedure (AKA function) in code is a set of coded instructions that informs a computer how to run a program. Procedural abstraction is knowing what a procedure does and how to implement it without knowing all the details of how the procedure works.
 ### MVC
