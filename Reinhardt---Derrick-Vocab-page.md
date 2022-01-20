@@ -40,6 +40,8 @@ async function getcovid() {
 9.  Blueprints: Similar to Flask Application, a software design or outline that is utilized prior to the actual creation of the software.
 ```
 app.register_blueprint(app_crud)
+```
+```
 app_crud = Blueprint('crud', __name__,
                      url_prefix='/crud',
                      template_folder='templates/crud',
