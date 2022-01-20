@@ -21,8 +21,17 @@ async function getcovid() {
   - Web API: a framework that helps create and develop HTTP and accesses the web using HTTP protocol
   - REST: a framework based on werkzeug to build Restful API
   - FETCH: a JavaScript interface for accessing HTTP pipelines, such as requests and responses
-  - Async: CRUD Database, MVC, used as a foundation for multiple Python asynchronous frameworks that provide network and web-servers, database connection 
-           libraries, and more
+  - Async: CRUD Database, MVC, used as a foundation for multiple Python asynchronous frameworks that provide network and web-servers, database connection libraries, and more (below async is used so the code does not get stuck waiting for the fetch response from the api.)
+```
+async function getcovid() {
+        const response = await fetch("https://covid-19-data.p.rapidapi.com/totals?format=json", {
+            "method": "GET",
+            "headers": {
+                "x-rapidapi-host": "covid-19-data.p.rapidapi.com",
+                "x-rapidapi-key": "e6bd77677amsh90e6e0d99503c97p115f93jsn608379db2bc4"
+            }
+        })
+```
   - Request: Use GET request by using get() function; requires 1 argument, provides data, and contains all of the info within the URL.
   - Response: GET request, using the function .Response(), provides data straight to the server rather than the URL.
 9.  Blueprints: Similar to Flask Application, a software design or outline that is utilized prior to the actual creation of the software.
