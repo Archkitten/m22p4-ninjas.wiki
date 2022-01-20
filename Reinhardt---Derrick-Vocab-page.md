@@ -38,6 +38,14 @@ async function getcovid() {
   - Request: Use GET request by using get() function; requires 1 argument, provides data, and contains all of the info within the URL.
   - Response: GET request, using the function .Response(), provides data straight to the server rather than the URL.
 9.  Blueprints: Similar to Flask Application, a software design or outline that is utilized prior to the actual creation of the software.
+```
+app.register_blueprint(app_crud)
+app_crud = Blueprint('crud', __name__,
+                     url_prefix='/crud',
+                     template_folder='templates/crud',
+                     static_folder='static',
+                     static_url_path='assets')
+```
 10. MVC: Stands for Model-View-Control, the model is how the page works, the view is what you see, the control is how the user interacts with the 
     website.
 11. Code Sequence, Procedures/Functions, Procedural Abstraction:
