@@ -25,7 +25,7 @@ function getBits() {
 3. Lossless/Lossy Compression: Lossless compresses the file to make it smaller while Lossy removes data from the file
 4. Metadata: Meta data is data on other data. For example data about a picture like the photographer and the time it was taken
 5. Computer Network, Parallel/Distributed computing: A computer network is a group of computers that work together to do tasks. Parallel computing uses mutiple processors to do one task while distributed uses multiple devices to do all tasks
-6. Protocol, TCP/IP, HTTP, GET, POST: TCP (Transmission Control Protocol) Transfers data through the internet using the address found by the internet protocol (IP) HTTP is Hypertext transfer protocol and helps us view, exchange, and fetch data  on the internet. GET gets the information from somewhere, GET could be used in a API to get the information from a rapidAPI.(Below is code used to get the covid informtion in the covid api on Reinhardt's page)
+6. Protocol, TCP/IP, HTTP, GET, POST:Protocol is a set of rules computers follow that describes how data is transmitted between devices TCP (Transmission Control Protocol) Transfers data through the internet using the address found by the internet protocol (IP) HTTP is Hypertext transfer protocol and helps us view, exchange, and fetch data  on the internet. GET gets the information from somewhere, GET could be used in a API to get the information from a rapidAPI.(Below is code used to get the covid informtion in the covid api on Reinhardt's page)
 ```
 
         const response = await fetch("https://covid-19-data.p.rapidapi.com/totals?format=json", {
