@@ -1,16 +1,16 @@
 # Arch Connor David Terms Page
 ## Arch
 ### Computer Network, Parallel/Distributed computing
-Computer Network - Connected with Routers, Modems, Switches, and End Devices. \
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpS8p-bTALlpw9JzbB_XHo3IwtDemAPkAeQw&usqp=CAU) \
-Parallel Computing - Solving algorithms using smaller computations/processes running at the same time. \
-Distributed Computing - Computers over different networks communicating in order to efficiently use processing power.
+* Computer Network - Connected with Routers, Modems, Switches, and End Devices.
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpS8p-bTALlpw9JzbB_XHo3IwtDemAPkAeQw&usqp=CAU)
+* Parallel Computing - Solving algorithms using smaller computations/processes running at the same time.
+* Distributed Computing - Computers over different networks communicating in order to efficiently use processing power.
 
 ### Protocol, TCP/IP, HTML, GET, POST
-TCP/IP - Transmission Control Protocol, handling transportation of data across networks, often creating an established connection between a client and server or client and client. Internet Protocol, handling the source and destination of information across the internet. \
-HTML - HyperText Markup Language, displaying information found in the internet in a human readable format, like text and images. \
-GET - Grabbing information from somewhere. \
-POST - Sending information somewhere.
+* TCP/IP - Transmission Control Protocol, handling transportation of data across networks, often creating an established connection between a client and server or client and client. Internet Protocol, handling the source and destination of information across the internet.
+* HTML - HyperText Markup Language, displaying information found in the internet in a human readable format, like text and images.
+* GET - Grabbing information from somewhere.
+* POST - Sending information somewhere.
 
 ### Web API, REST, FETCH, Async, Request, Response
 ### Blueprints
