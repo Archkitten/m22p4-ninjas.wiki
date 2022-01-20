@@ -5,14 +5,9 @@
 5. Computer Network, Parallel/Distributed computing: A computer network is a group of computers that work together to do tasks. Parallel computing uses mutiple processors to do one task while distributed uses multiple devices to do all tasks
 6. Protocol, TCP/IP, HTTP, GET, POST: TCP (Transmission Control Protocol) Transfers data through the internet using the address found by the internet protocol (IP) HTTP is Hypertext transfer protocol and helps us view, exchange, and fetch data  on the internet. GET gets the information from somewhere, GET could be used in a API to get the information from a rapidAPI.(Below is code used to get the covid informtion in the covid api on Reinhardt's page)
 ```
-async function getcovid() {
+
         const response = await fetch("https://covid-19-data.p.rapidapi.com/totals?format=json", {
             "method": "GET",
-            "headers": {
-                "x-rapidapi-host": "covid-19-data.p.rapidapi.com",
-                "x-rapidapi-key": "e6bd77677amsh90e6e0d99503c97p115f93jsn608379db2bc4"
-            }
-        })
 ```
    POST does the opposite and pushes something out.
 
@@ -38,11 +33,6 @@ from crud.app_crud import app_crud
 ```
 async function getcovid() {
         const response = await fetch("https://covid-19-data.p.rapidapi.com/totals?format=json", {
-            "method": "GET",
-            "headers": {
-                "x-rapidapi-host": "covid-19-data.p.rapidapi.com",
-                "x-rapidapi-key": "e6bd77677amsh90e6e0d99503c97p115f93jsn608379db2bc4"
-            }
         })
 ```
   - Request: Use GET request by using get() function; requires 1 argument, provides data, and contains all of the info within the URL.
