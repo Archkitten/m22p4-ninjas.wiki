@@ -1,9 +1,9 @@
 # Arch Connor David Terms Page
 ## Arch
 ### Computer Network, Parallel/Distributed computing
-Computer Network - Connected with Routers, Modems, Switches, and End Devices.
+Computer Network - Connected with Routers, Modems, Switches, and End Devices. \
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpS8p-bTALlpw9JzbB_XHo3IwtDemAPkAeQw&usqp=CAU)
-Parallel Computing - Solving algorithms using smaller computations running at the same time.
+Parallel Computing - Solving algorithms using smaller computations running at the same time. \
 Distributed Computing - 
 
 ### Protocol, TCP/IP, HTML, GET, POST
@@ -38,10 +38,10 @@ def reverse_words(elements):
   return result
 ```
 ### MVC
-MVC stands for Model, View, Controller. MVC is a way to organize code with the idea that each code section has a unique purpose. Model code holds raw data or defines essential components of an application. View code is what the user sees and interacts with. Controller code is the brains of the application, tying together Model and View. It receives user input and decides what to do with it.
+MVC stands for Model, View, Controller. MVC is a way to organize code with the idea that each code section has a unique purpose. Model code holds raw data or defines essential components of an application. View code is what the user sees and interacts with. Controller code is the brains of the application, tying together Model and View. It receives user input and decides what to do with it. \
 ![](https://media.geeksforgeeks.org/wp-content/uploads/MVC-Design-Pattern.png)
 ### Sort, Search-Linear/Binary
-A linear search involves searching every list element individually until the item is found. Binary search involves recursively finding the middle element in each list. We can eliminate the half that does not include the desired element. The process repeats until the middle element matches the desired element. This proceess requires sorted data (meaning data is is order). 
+A linear search involves searching every list element individually until the item is found. Binary search involves recursively finding the middle element in each list. We can eliminate the half that does not include the desired element. The process repeats until the middle element matches the desired element. This proceess requires sorted data (meaning data is is order). \
 ![](https://i2.wp.com/algorithms.tutorialhorizon.com/files/2019/08/Linear-Search-VS-Binary-Search.png?resize=548%2C462&ssl=1)
 ## David
 ### Binary/Hexadecimal, Bit, Nibble, Byte
