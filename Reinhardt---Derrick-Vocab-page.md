@@ -1,5 +1,4 @@
-1. Binary/Hexadecimal, Bit, Nibble, Byte: Binary is 0's and 1's used to represent a number. hexadecimal is a 16 symbol system using 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F. A bit is one 1 or 0. A nibble is 4 bits. A byte is 8 bits(Below shows the comparison)
-![(https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.quora.com%2FWhy-is-hexadecimal-used-instead-of-binary&psig=AOvVaw05AMEWYQjXCd2PDD2kIPzq&ust=1642793509987000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCLjB6PKIwfUCFQAAAAAdAAAAABAD)]
+1. Binary/Hexadecimal, Bit, Nibble, Byte: Binary is 0's and 1's used to represent a number. hexadecimal is a 16 symbol system using 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F. A bit is one 1 or 0. A nibble is 4 bits. A byte is 8 bits(Below shows the comparison)![](https://qph.fs.quoracdn.net/main-qimg-a559a129ce24f30224b5b091f08bd6fd)`
 2. Data, Data Abstraction: Data is information on something and data abstraction is making data smaller into a simpler way of showing the whole. For example taking a lot of info and only providing the important stuff
 3. Lossless/Lossy Compression: Lossless compresses the file to make it smaller while Lossy removes data from the file
 4. Metadata: Meta data is data on other data. For example data about a picture like the photographer and the time it was taken
