@@ -25,7 +25,6 @@ from crud.app_crud import app_crud
 ```
 ### Code Sequence, Procedures/Function, Procedural Abstraction
 A sequence in code just means that there is a logical order in which commands are executed in code in order to complete a desired task. A procedure (AKA function) in code is a set of coded instructions that informs a computer how to run a program. Procedural abstraction is knowing what a procedure does and how to implement it without knowing all the details of how the procedure works.
-### MVC
 ```
 def reverse_words(elements):
   result = ''
@@ -33,6 +32,7 @@ def reverse_words(elements):
     result = combine_text(str(elem), result)
   return result
 ```
+### MVC
 MVC stands for Model, View, Control. MVC is a way to organize code with the idea that each code section has a unique purpose. Model code holds raw data or defines essential components of an application. View code is what the user sees and interacts with. Control code is the brains of the application, tying together Model and View. It receives user input and decides what to do with it.
 ### Sort, Search-Linear/Binary
 A linear search involves searching every list element individually until the item is found. Binary search involves recursively finding the middle element in each list. We can eliminate the half that does not include the desired element. The process repeats until the middle element matches the desired element. This proceess requires sorted data (meaning data is is order). 
