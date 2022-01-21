@@ -35,7 +35,7 @@ def show(page):
         return render_template(f'pages/{page}.html')
     except TemplateNotFound:
         abort(404)
-``
+`` \
 ``
 from flask import Flask
 from yourapplication.simple_page import simple_page
