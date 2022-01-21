@@ -17,7 +17,7 @@
 ### OOP, Class, Attribute, Method, Object
 ## Connor
 ### Lossless/Lossy Compression
-Compression is the process of reducing file sizes and changing attributes of an image or audio file, which include file type, resolution, dimensions, and bit depth. In lossless compression, file sizes are reduced without changing the quality, and can be restored to their original size without a loss of quality. By contrast, lossy compression removes data while reducing file size. ".png" is a lossless compression type, and ".jpeg" is lossy.
+Compression is the process of reducing file sizes and changing attributes of a file, which include file type, resolution, dimensions, and bit depth. In lossless compression, file sizes are reduced without changing the quality, and can be restored to their original size without a loss of quality. Lossless compression uses more bandwidth and a larger file size. By contrast, lossy compression removes data while reducing file size. It uses less bandwidth and a smaller file size, but has lower quality. ".png" images and ".zip" archives are lossless compression types, and ".jpeg" and ".mp3" are lossy.
 ### Library, Dependencies, Import
 A library uses existing code to improve the easy and efficiency of coding. It is a collection of precompiled routines (called modules and stored in object format) that a program can use. A dependency is a specific library that a line of code references directly in an application (this is called importing).
 ```
@@ -34,16 +34,14 @@ import random
 from crud.app_crud import app_crud
 ```
 ### Code Sequence, Procedures/Function, Procedural Abstraction
-A sequence in code just means that there is a logical order in which commands are executed in code in order to complete a desired task. A procedure (AKA function) in code is a set of coded instructions that informs a computer how to run a program. Procedural abstraction is knowing what a procedure does and how to implement it without knowing all the details of how the procedure works.
+A sequence in code just means that there is a logical order in which commands are executed in code in order to complete a desired task. A procedure (AKA function) in code is a set of coded instructions that informs a computer how to run a program. Procedural abstraction is knowing what a procedure does and how to implement it without knowing all the details of how the procedure works. For example, we know what the "print" function does and how to use it, but not how it works. 
 ```
-def reverse_words(elements):
-  result = ''
-  for elem in elements:
-    result = combine_text(str(elem), result)
-  return result
+def combine_text(x, y):
+  first_word_and_space = add_together(str(x), ' ')
+  return add_together(first_word_and_space, str(y))
 ```
 ### MVC
-MVC stands for Model, View, Controller. MVC is a way to organize code with the idea that each code section has a unique purpose. Model code holds raw data or defines essential components of an application. View code is what the user sees and interacts with. Controller code is the brains of the application, tying together Model and View. It receives user input and decides what to do with it. \
+MVC stands for Model, View, Controller. MVC is a way to organize code with the idea that each code section has a unique purpose. Model code holds raw data or defines essential components of an application. It is the central component and directly manages the data, logic, and rules of an app. View code is what the user sees and interacts with. Controller is the brains of the application, tying together Model and View. It receives user input and converts it into commands for the model or view. \
 ![](https://media.geeksforgeeks.org/wp-content/uploads/MVC-Design-Pattern.png)
 ### Sort, Search-Linear/Binary
 A linear search involves searching every list element individually until the item is found. Binary search involves recursively finding the middle element in each list. We can eliminate the half that does not include the desired element. The process repeats until the middle element matches the desired element. This proceess requires sorted data (meaning data is is order). \
