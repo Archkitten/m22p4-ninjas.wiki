@@ -21,7 +21,7 @@
 * Response - The data received after a request.
 
 ### Blueprints
-``
+```
 from flask import Blueprint, render_template, abort
 from jinja2 import TemplateNotFound
 
@@ -35,15 +35,15 @@ def show(page):
         return render_template(f'pages/{page}.html')
     except TemplateNotFound:
         abort(404)
-``
+```
 
-``
+```
 from flask import Flask
 from yourapplication.simple_page import simple_page
 
 app = Flask(__name__)
 app.register_blueprint(simple_page)
-``
+```
 Code blocks taken from here: [https://flask.palletsprojects.com/en/2.0.x/blueprints/](https://flask.palletsprojects.com/en/2.0.x/blueprints/)
 * Blueprints - Similar to an abstract code block. It can be used to call a registered blueprint that renders an HTML page from outside main.py, allowing the sorting of @app.routes in main.py to become easier. There might be other uses or functionalities, but this one applies to our project the most.
 
