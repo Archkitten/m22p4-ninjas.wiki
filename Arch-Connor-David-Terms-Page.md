@@ -13,8 +13,45 @@
 * POST - Sending information somewhere.
 
 ### Web API, REST, FETCH, Async, Request, Response
+* Web API - Application Programming Interface, a framework or concept that provides REST functionalities across the web, supported by many programming languages.
+* REST - Representational state transfer, the transferal of data across HTTP using a client/server model.
+* FETCH - Getting data from somewhere.
+* Async - Retrieving data without requiring a website refresh or reload.
+* Request - Asking for data.
+* Response - The data received after a request.
+
 ### Blueprints
+``
+from flask import Blueprint, render_template, abort
+from jinja2 import TemplateNotFound
+
+simple_page = Blueprint('simple_page', __name__,
+                        template_folder='templates')
+
+@simple_page.route('/', defaults={'page': 'index'})
+@simple_page.route('/<page>')
+def show(page):
+    try:
+        return render_template(f'pages/{page}.html')
+    except TemplateNotFound:
+        abort(404)
+``
+``
+from flask import Flask
+from yourapplication.simple_page import simple_page
+
+app = Flask(__name__)
+app.register_blueprint(simple_page)
+``
+Code blocks taken from here: [https://flask.palletsprojects.com/en/2.0.x/blueprints/](https://flask.palletsprojects.com/en/2.0.x/blueprints/)
+* Blueprints - Similar to an abstract code block. It can be used to call a registered blueprint that renders an HTML page from outside main.py, allowing the sorting of @app.routes in main.py to become easier. There might be other uses or functionalities, but this one applies to our project the most.
+
 ### OOP, Class, Attribute, Method, Object
+* OOP - Object Oriented Programming, using Classes and Objects in order to... create code. Probably multiple Classes and multiple Objects calling the methods inside of those Classes can be considered OOP. Object Oriented Programming makes the code much easier to read and much easier to work with, as the data is sorted into relevant or similar Classes and easily readable when Objects call them.
+* Class - A container that holds attributes and methods. It doesn't run on it's own and requires an Object to be instantiated of the same Class type, and only then can code be ran through using the Object to call one of it's methods.
+* Attribute - Uh, variables. Anything else?
+* Method - Otherwise known as Functions or Procedures. Contains actual logic and code, but it doesn't run by itself. If it's a standalone method, it needs to be called in order to run. If it's part of a Class, it requires an Object to first be instantiated by the corresponding Class type, then the Object needs to be used to call the method.
+
 ## Connor
 ### Lossless/Lossy Compression
 Compression is the process of reducing file sizes and changing attributes of a file, which include file type, resolution, dimensions, and bit depth. In lossless compression, file sizes are reduced without changing the quality, and can be restored to their original size without a loss of quality. Lossless compression uses more bandwidth and a larger file size. By contrast, lossy compression removes data while reducing file size. It uses less bandwidth and a smaller file size, but has lower quality. ".png" images and ".zip" archives are lossless compression types, and ".jpeg" and ".mp3" are lossy.
