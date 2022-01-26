@@ -82,14 +82,53 @@ def combine_text(x, y):
 MVC stands for Model, View, Controller. MVC is a way to organize code with the idea that each code section has a unique purpose. Model code holds raw data or defines essential components of an application. It is the central component and directly manages the data, logic, and rules of an app. View code is what the user sees and interacts with. Controller is the brains of the application, tying together Model and View. It receives user input and converts it into commands for the model or view. \
 ![](https://media.geeksforgeeks.org/wp-content/uploads/MVC-Design-Pattern.png)
 ### Sort, Search-Linear/Binary
-A linear search involves searching every list element individually until the item is found. Binary search involves recursively finding the middle element in each list. We can eliminate the half that does not include the desired element. The process repeats until the middle element matches the desired element. This proceess requires sorted data (meaning data is is order). \
+A linear search involves searching every list element individually until the item is found. Binary search involves recursively finding the middle element in each list. We can eliminate the half that does not include the desired element. The process repeats until the middle element matches the desired element. This process requires sorted data (meaning data is is order). \
 ![](https://i2.wp.com/algorithms.tutorialhorizon.com/files/2019/08/Linear-Search-VS-Binary-Search.png?resize=548%2C462&ssl=1)
 ## David
 ### Binary/Hexadecimal, Bit, Nibble, Byte
 Binary and hexadecimal are both numbers used by computers to store data. A binary digit, or bit , is the smallest unit of data in computing. It is represented by a 0 or a 1. Hexadecimal is a base 16 system used to simplify how binary is represented. This means an 8-bit binary number can be written using only two different hex digits - one hex digit for each nibble. A nibble is four binary digits or half of an eight-bit byte. A nibble can be conveniently represented by one hexadecimal digit. A byte is the basic unit of information in computer storage and processing. A byte consists of 8 adjacent binary digits (bits), each of which consists of a 0 or 1.
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.oreilly.com%2Flibrary%2Fview%2Fccna-routing-and%2F9780133381351%2Fapp01.html&psig=AOvVaw1JS2ucRT63ZbHo_zrSyG0e&ust=1643316705562000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCLj49Pal0PUCFQAAAAAdAAAAABAN)
 ### Data, Data Abstraction
 Data is simply information that has been translated into a form that is efficient for movement or processing. Data abstraction is a principle of data modeling theory that emphasizes the clear separation between the external interface of objects and internal data handling and manipulation.
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fafteracademy.com%2Fblog%2Fwhat-is-data-abstraction-in-dbms-and-what-are-its-three-levels&psig=AOvVaw2v8qkOYklm_OihyIh3t39v&ust=1643316783647000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCNj03p2m0PUCFQAAAAAdAAAAABAD)
 ### Metadata
 Metadata is data that provide information about other data. Metadata summarizes basic information about data, making finding & working with particular instances of data easier.
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdataedo.com%2Fkb%2Fdata-glossary%2Fwhat-is-metadata&psig=AOvVaw1QFT-wD-mkJL5GvJ420zMB&ust=1643316831142000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCICB2rOm0PUCFQAAAAAdAAAAABAD)
 ### CRUD
 Stands for Create, Read, Update, and Delete. CRUD are the four functions that are considered necessary to implement a persistent storage application.
+```
+def create(self):
+        try:
+            # creates a person object from Users(db.Model) class, passes initializers
+            db.session.add(self)  # add prepares to persist person object to Users table
+            db.session.commit()  # SqlAlchemy "unit of work pattern" requires a manual commit
+            return self
+        except IntegrityError:
+            db.session.remove()
+            return None
+
+    def read(self):
+        return {
+            "userID": self.userID,
+            "name": self.name,
+            "description": self.description,
+            "password": self.password,
+            "phone": self.phone
+        }
+
+    def update(self, name, password="", phone=""):
+        """only updates values with length"""
+        if len(name) > 0:
+            self.name = name
+        if len(password) > 0:
+            self.password = password
+        if len(phone) > 0:
+            self.phone = phone
+        db.session.commit()
+        return self
+
+    def delete(self):
+        db.session.delete(self)
+        db.session.commit()
+        return None
+```
