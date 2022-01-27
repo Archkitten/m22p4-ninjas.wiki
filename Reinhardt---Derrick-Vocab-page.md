@@ -50,7 +50,7 @@ app_crud = Blueprint('crud', __name__,
                      static_url_path='assets')
 ```
 10. MVC: Stands for Model-View-Control, the model is how the page works, the view is what you see, the control is how the user interacts with the 
-    website.
+    website.![](https://developer.mozilla.org/en-US/docs/Glossary/MVC/model-view-controller-light-blue.png)
 11. Code Sequence, Procedures/Functions, Procedural Abstraction:
   - Code Sequence: Carry out operations with several phases by changing the sequence in which commands are performed.
   - Procedures/Functions: Steps: Determine the parameters, Name the procedure, Write the procedure.(Below is the tester function used to 
