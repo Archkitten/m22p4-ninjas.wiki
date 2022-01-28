@@ -75,9 +75,6 @@ def is_palindrome(self):
 12. OOP, Class, Attribute, Method, Object
   - OOP: Object-Oriented Programming, consists of both data and code, and is based on classes.
   - Class: Data and Functions, a template for constructing objects and adding functions or attributes to them.
-```
-class Palindrome:
-```
   - Attribute: A variable that can be set to different values.
   - Method: A process for defining the objects that make up a class.
   - Object: A section of code to which classes and attributes can be given in order to conduct operations.
