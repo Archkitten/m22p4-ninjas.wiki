@@ -1,0 +1,16 @@
+The create task is a original code that includes:
+1.  One of the following:
+* the user (including user actions that trigger events)
+* a device
+* an online data stream
+* a file
+2.  A list
+3.  A procedure or function
+4.  An algorithm
+
+After this a video will be made that must include
+* Input to your program
+* At least one aspect of the functionality of your program
+* Output produced by your program 
+
+And finally a written response to multiple different questions
