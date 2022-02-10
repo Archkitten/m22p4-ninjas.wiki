@@ -1,3 +1,6 @@
+My Idea:
+I will create an astronomy trivia quiz. User will input a preferred category and number of questions. The program will keep track of the score and ask the number of questions the user inputs. If the user requests a certain category, all the questions will be from that category. 
+
 1. PROGRAM CODE (CREATED INDEPENDENTLY OR COLLABORATIVELY)
 Submit one PDF file that contains all of your program code (including
 comments). Include comments or acknowledgments for any part of the
