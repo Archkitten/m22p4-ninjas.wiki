@@ -29,3 +29,21 @@ list1 = [
 
 Example of procedure:
 Example of an algorithm:
+```
+if score >= 90:
+    import random
+    print(random.choice(list1))
+elif score >= 80:
+    import random
+    print(random.choice(list2))
+elif score >= 70:
+    import random
+    print(random.choice(list3))
+elif score >= 60:
+    import random
+    print(random.choice(list4))
+else:
+    if score >= 0:
+        import random
+        print(random.choice(list5))
+```
