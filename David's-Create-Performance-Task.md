@@ -1,11 +1,3 @@
-General Requirements:
+General Requirements: https://apcentral.collegeboard.org/pdf/ap-csp-student-task-directions.pdf?course=ap-computer-science-principles
 
-You will be provided with a significant amount of class time during the remainder of the trimester to complete and submit the following: (FYI, CB suggests 12 hours of class time because of the digital divide)
-
-* Final program code (created independently or collaboratively) 
-* A video that displays the running of your program and demonstrates functionality you developed (created independently) 
-* Written responses to all the prompts in the performance task (created independently)
-
-Scoring guidelines and instructions for submitting your dry run performance task are the same as those on the AP Computer Science Principles Exam page on AP Central.  The differences: document code, answers, and place Video link on Wiki/Jekyll Page; incorporate code into your PBL project.
-
-https://apcentral.collegeboard.org/pdf/ap-csp-student-task-directions.pdf?course=ap-computer-science-principles
+According to the link, our Create Task assignment is supposed to have a user input, a list, a function, and an algorithm that includes sequencing, selection, and iteration within the function. So based on that, I have an idea for an "Astronomer Trivia" page, where the user will be presented with 10 questions about the world's most well-known astronomers throughout history. For every correct answer, they get 100 points. It's considered a pass if the user gets at least 700 points. A list and function can be used for the points. The questions will be randomly selected, so the algorithm will be in the random selection of the questions. The algorithms could also be used in the points function.
