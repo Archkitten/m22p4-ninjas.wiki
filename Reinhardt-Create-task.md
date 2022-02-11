@@ -16,7 +16,7 @@ After this a video will be made that must include
 And finally a written response to multiple different questions
 
 Example of list:
-''
+```
 list1 = [
     "1",
     "2",
@@ -25,7 +25,7 @@ list1 = [
     "5",
 
 ]
-''
+```
 
 Example of procedure:
 Example of an algorithm:
