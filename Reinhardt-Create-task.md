@@ -14,3 +14,18 @@ After this a video will be made that must include
 * Output produced by your program 
 
 And finally a written response to multiple different questions
+
+Example of list:
+''
+list1 = [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+
+]
+''
+
+Example of procedure:
+Example of an algorithm:
