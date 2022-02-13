@@ -1,5 +1,3 @@
-![Design for Create Task](https://drive.google.com/file/d/1HY0dkll_zUpD-YOc58Ov2XnDVFTGYl0S/view?usp=sharing)
-
 General Requirements: https://apcentral.collegeboard.org/pdf/ap-csp-student-task-directions.pdf?course=ap-computer-science-principles
 
 According to the link, our Create Task assignment is supposed to have a user input, a list, a function, and an algorithm that includes sequencing, selection, and iteration within the function. So based on that, I have an idea for an "Astronomer Trivia" page, where the user will be presented with 10 pre-determined multiple choice questions about 10 of the astronomers I have placed in my database. For every correct answer, they get 100 points.
