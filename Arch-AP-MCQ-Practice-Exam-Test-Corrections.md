@@ -65,8 +65,20 @@ Correct Answer: (A) Running processes P and Q on one processor and processes R a
 
 [Explanation]
 
-## Question [Number]
+## Question 68
 
+The following code segment is intended to remove all duplicate elements in the list myList. The procedure does not work as intended.
+```
+j ← LENGTH(myList)
+REPEAT UNTIL(j = 1)
+{
+  IF(myList[j] = myList[j - 1])
+  {
+  REMOVE(myList, j)
+  }
+  j ← j - 1
+}
+```
 ### [Something]
 
 I chose: (?) [Something] \
