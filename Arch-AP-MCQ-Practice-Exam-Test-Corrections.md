@@ -7,3 +7,4 @@
 I chose: (A) The amount of time it takes guest users to send and receive large files is likely to decrease. \
 Correct Answer: (D) Guest users will be restricted in the maximum amount of data that they can send and receive per second. \
 
+Limiting bandwidth indeed restricts the travel speed of data across the Internet. I don't know why I selected (A), must have read it wrong. Perhaps I read too fast and saw 'The amount of...large files is likely to decrease'.
