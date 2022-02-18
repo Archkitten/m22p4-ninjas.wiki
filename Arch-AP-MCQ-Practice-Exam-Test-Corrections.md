@@ -57,10 +57,10 @@ A certain computer has two identical processors that are able to run in parallel
     <td>15 seconds</td>
   </tr>
 </table>
-### [Something]
+### Which of the following parallel computing solutions would minimize the amount of time it takes to execute all four processes?
 
-I chose: (?) [Something] \
-Correct Answer: (?) [Something]
+I chose: (B) Running processes P and R on one processor and processes Q and S on the other processor \
+Correct Answer: (A) Running processes P and Q on one processor and processes R and S on the other processor
 
 [Explanation]
 
