@@ -63,7 +63,7 @@ A certain computer has two identical processors that are able to run in parallel
 I chose: (B) Running processes P and R on one processor and processes Q and S on the other processor \
 Correct Answer: (A) Running processes P and Q on one processor and processes R and S on the other processor
 
-[Explanation]
+A misunderstanding on my part. There are only two processors, and the processes will run one after another. In other words, if I ran P and R on one processor, it would run P first (30 seconds), then run R (20 seconds), making the entire processor take 50 seconds to run. Since we have two processors, we'd want to make the runtime for both of them as similar as possible, that way one processor isn't waiting for the other to complete its calculations. Answer A is the best for this, making processor 1 run P+Q (30+10=40) and processor 2 run R+S (20+15=35). That way, the time it takes to complete all processes is 40 seconds, the larger of the two runtimes.
 
 ## Question 68
 
