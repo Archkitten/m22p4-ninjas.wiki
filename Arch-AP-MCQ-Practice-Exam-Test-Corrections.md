@@ -30,10 +30,33 @@ Each student at a school has a unique student ID number. A teacher has the follo
 I chose: (C) Spreadsheets II and III \
 Correct Answer: (A) Spreadsheets I and II
 
-[Explanation]
+I did not realize Spreadsheet I also contained the grade point average. In this case, my answer is worse because using Spreadsheet III will only give students with GPA higher than 3.5, while using Spreadsheet I will give all students and their GPA. This will allow a better analysis of whether students who play a sport are more or less likely to have a higher GPA than students who do not play any sports.
 
 ## Question 57
 
+A certain computer has two identical processors that are able to run in parallel. The following table indicates the amount of time it takes to execute each of four processes on a single processor. Assume that none of the processes is dependent on any of the other processes.
+<table>
+  <tr>
+    <th>Process</th>
+    <th>Execution Time on Either Processor</th>
+  </tr>
+  <tr>
+    <td>P</td>
+    <td>30 seconds</td>
+  </tr>
+  <tr>
+    <td>Q</td>
+    <td>10 seconds</td>
+  </tr>
+  <tr>
+    <td>R</td>
+    <td>20 seconds</td>
+  </tr>
+  <tr>
+    <td>S</td>
+    <td>15 seconds</td>
+  </tr>
+</table>
 ### [Something]
 
 I chose: (?) [Something] \
