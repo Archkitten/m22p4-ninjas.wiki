@@ -79,9 +79,9 @@ REPEAT UNTIL(j = 1)
   j ← j - 1
 }
 ```
-### [Something]
+### For which of the following contents of myList will the procedure NOT produce the intended results?
 
-I chose: (?) [Something] \
-Correct Answer: (?) [Something]
+I chose: (C) [30, 50, 40, 10, 20, 40] \
+Correct Answers: (A) [10, 10, 20, 20, 10, 10] and (C) [30, 50, 40, 10, 20, 40]
 
-[Explanation]
+I forgot it was multiple choice... Anyways, the 'remove duplicates' program is in fact not a 'remove duplicates' algorithm, but a 'remove consecutive duplicates' algorithm. It only removes a number if the element to the left of it is the same, meaning it will leave duplicates if they aren't consecutive. In this case, C is correct because the 40s are apart, meaning the program wouldn't work as intended and would leave both 40s in the list. A is also correct because it would only remove the rightmost 10 of both pairs, leaving the final list to be [10, 20, 10]. Since there is still a duplicate 10, the program doesn't work as intended.
