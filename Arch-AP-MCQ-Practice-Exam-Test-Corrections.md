@@ -4,9 +4,48 @@
 
 ### A local router is configured to limit the bandwidth of guest users connecting to the Internet. Which of the following best explains the result of this configuration as compared to a configuration in which the router does not limit the bandwidth?
 
-**I chose:** (A) The amount of time it takes guest users to send and receive large files is likely to decrease. \
-**Correct Answer:** (D) Guest users will be restricted in the maximum amount of data that they can send and receive per second.
+I chose: (A) The amount of time it takes guest users to send and receive large files is likely to decrease. \
+Correct Answer: (D) Guest users will be restricted in the maximum amount of data that they can send and receive per second.
 
 Limiting bandwidth indeed restricts the travel speed of data across the Internet. I don't know why I selected (A), must have read it wrong. Perhaps I read too fast and saw 'The amount of...large files is likely to decrease'.
 
-## Question
+## Question 30
+
+### Which of the following best explains how data is transmitted on the Internet?
+
+I chose: (A) Data is broken into packets, which are all sent to the recipient in a specified order along the same path. \
+Correct Answer: (B) Data is broken into packets, which can be sent along different paths.
+
+I actually didn't know about this, I thought the data would stick together in something like TCP. I guess UDP might send packets wherever.
+
+## Question 56
+
+Each student at a school has a unique student ID number. A teacher has the following spreadsheets available.
+* Spreadsheet I contains information on all students at the school. For each entry in this spreadsheet, the student name, the student ID, and the student’s grade point average are included.
+* Spreadsheet II contains information on only students who play at least one sport. For each entry in this spreadsheet, the student ID and the names of the sports the student plays are included.
+* Spreadsheet III contains information on only students whose grade point average is greater than 3.5. For each entry in this spreadsheet, the student name and the student ID are included.
+* Spreadsheet IV contains information on only students who play more than one sport. For each entry in this spreadsheet, the student name and the student ID are included.
+### The teacher wants to determine whether students who play a sport are more or less likely to have higher grade point averages than students who do not play any sports. Which of the following pairs of spreadsheets can be combined and analyzed to determine the desired information?
+
+I chose: (C) Spreadsheets II and III \
+Correct Answer: (A) Spreadsheets I and II
+
+[Explanation]
+
+## Question 57
+
+### [Something]
+
+I chose: (?) [Something] \
+Correct Answer: (?) [Something]
+
+[Explanation]
+
+## Question [Number]
+
+### [Something]
+
+I chose: (?) [Something] \
+Correct Answer: (?) [Something]
+
+[Explanation]
