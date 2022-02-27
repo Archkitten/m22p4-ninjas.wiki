@@ -23,3 +23,4 @@ The first program code segment must show how data have been stored in the list:
         "What does Dwayne Johnson become when he lands on the moon? A moon rock.",
         "Why was the moon landing fake? Because the moon is still up there. It did not land anywhere."
 ```
+List is stored in two categories ("pun" and "mpun"), where "pun" represents sun puns and "mpun" represents moon puns.
