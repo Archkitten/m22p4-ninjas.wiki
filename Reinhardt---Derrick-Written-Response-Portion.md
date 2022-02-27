@@ -1,18 +1,21 @@
-Describes the overall purpose of the program:
+**3a. Provide a written response that does all three of the following:**
+**i. Describes the overall purpose of the program:**
 * The program is used to calculate whether or not you are more of the sun or moon.
 * There will be 7 questions asked that require a reply on a scale from 1 to 5, 1 being more of a moon while 5 being more of a sun.
 * The user can not put a number lower than 1 or higher than 5; if they do they will receive an error.
 
-Describes what functionality of the program is demonstrated in the video:
-* The functions the program uses are 
+**ii. Describes what functionality of the program is demonstrated in the video:**
+* The python program uses for loops to call the given variables in the html which are then sent to another for loop which adds them all together which creates a total that can be divided and referenced in conditionals later that will determine what the users message will say. This message is stored in a list and the conditionals will reference a random list item and send it back to the html to be displayed
 
-Describes the input and output of the program demonstrated in the video
+**iii. Describes the input and output of the program demonstrated in the video:**
 * The input is the numbers inputted by the user
 * The outputs are the percentages of sun and moon and the response of whether you are more of sun or moon, followed by a pun following your outcome.
 
-The first program code segment must show how data have been stored in the list:
+**3b. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.**
+
+**The first program code segment must show how data have been stored in the list:**
 ```
-    pun = ["Youre so sunny",
+    pun = ["You're so sunny",
            "Going to space? Been there, sun that!",
            "Going to space? Been there, sun that!",
            "The sun has loads of degrees, but it's never even been to university!"
@@ -24,3 +27,30 @@ The first program code segment must show how data have been stored in the list:
         "Why was the moon landing fake? Because the moon is still up there. It did not land anywhere."
 ```
 List is stored in two categories ("pun" and "mpun"), where "pun" represents sun puns and "mpun" represents moon puns.
+
+**The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose:**
+```
+    if request.form:
+        for i in range(7):
+            reqformval = "ques" + str(i+1)
+            ques[i] = request.form.get(reqformval)
+            print(ques[i])
+        #calculates percentage moon
+        if ques[0] != "":
+            resultpy = calculate(ques)
+            percentagemoon = 100 - resultpy
+        else:
+            resultpy = 9999
+            #gives message based on whether sun or moon(random item from list)
+        if resultpy > percentagemoon:
+            msg = "You are more like the sun!!!!" + " " + (random.choice(pun))
+        else:
+            msg = "You are more like the moon!!!!" + " " + (random.choice(mpun))
+```
+After the percentages are calculated, it results in if and else statements that provide the puns.
+
+**Identifies the name of the list being used in this response:**
+**Describes what the data contained in the list represent in your program:**
+**Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list:**
+**3c. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure:**
+**The first program code segment must be a student-developed procedure that:**
