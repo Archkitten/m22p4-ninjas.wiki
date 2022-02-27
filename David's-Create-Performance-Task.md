@@ -9,3 +9,11 @@ According to the link, our Create Task assignment is supposed to have a user inp
 * Output: player's score and correct/incorrect answers
 
  [Create Task Design](https://docs.google.com/presentation/d/1Ke6S12u70f-ZVIK2NTKrmcM_jDnPNaQktOc_ltzKFC0/edit#slide=id.g114cdc814b5_0_87)
+
+Screenshot of Create Task:
+
+![Screenshot of Create Task](https://github.com/Archkitten/m22p4-ninjas/blob/512be6896176600fc88839b10d164f67508d386b/static/img/Astronomer%20Trivia%20Page.PNG)
+
+Screenshot of Scoring:
+
+![](https://github.com/Archkitten/m22p4-ninjas/blob/720fc57ee78f0c2cac5caaa481fbe890c597174e/static/img/Scoring%20Screenshot.PNG)
