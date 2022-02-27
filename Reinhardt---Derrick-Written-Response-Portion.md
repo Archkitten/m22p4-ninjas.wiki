@@ -13,7 +13,7 @@
 
 **3b. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.**
 
-**The first program code segment must show how data have been stored in the list:**
+**i. The first program code segment must show how data have been stored in the list:**
 ```
     pun = ["You're so sunny",
            "Going to space? Been there, sun that!",
@@ -28,7 +28,7 @@
 ```
 List is stored in two categories ("pun" and "mpun"), where "pun" represents sun puns and "mpun" represents moon puns.
 
-**The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose:**
+**ii. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose:**
 ```
     if request.form:
         for i in range(7):
@@ -49,8 +49,16 @@ List is stored in two categories ("pun" and "mpun"), where "pun" represents sun 
 ```
 After the percentages are calculated, it results in if and else statements that provide the puns.
 
-**Identifies the name of the list being used in this response:**
-**Describes what the data contained in the list represent in your program:**
-**Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list:**
+**iii. Identifies the name of the list being used in this response:**
+* "pun" and "mpun"
+**iv. Describes what the data contained in the list represent in your program:**
+* The data stored in our lists are sun and moon puns
+**v. Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list:**
+* If the selected lists were not written in my program, then the puns will randomly come out and will not be categorized as two lists. The sun and moon puns would be mixed up.
+
 **3c. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure:**
 **The first program code segment must be a student-developed procedure that:**
+□ Defines the procedure’s name and return type (if necessary)
+□ Contains and uses one or more parameters that have an effect on the functionality of the procedure
+□ Implements an algorithm that includes sequencing, selection, and iteration
+
