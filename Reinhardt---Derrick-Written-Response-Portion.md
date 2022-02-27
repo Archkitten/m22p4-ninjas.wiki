@@ -11,7 +11,7 @@ Describes the input and output of the program demonstrated in the video
 * The outputs are the percentages of sun and moon and the response of whether you are more of sun or moon, followed by a pun following your outcome.
 
 The first program code segment must show how data have been stored in the list:
-``
+```
     pun = ["Youre so sunny",
            "Going to space? Been there, sun that!",
            "Going to space? Been there, sun that!",
@@ -22,4 +22,4 @@ The first program code segment must show how data have been stored in the list:
         "What does Buzz Aldrin say when he meets people? I am the second person to land on the moon. Neil before me.",
         "What does Dwayne Johnson become when he lands on the moon? A moon rock.",
         "Why was the moon landing fake? Because the moon is still up there. It did not land anywhere."
-``
+```
