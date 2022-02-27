@@ -47,7 +47,7 @@ List is stored in two categories ("pun" and "mpun"), where "pun" represents sun 
         else:
             msg = "You are more like the moon!!!!" + " " + (random.choice(mpun))
 ```
-After the percentages are calculated, it results in if and else statements that provide the puns.
+After the percentages are calculated, if and else statements are used to determine which list of puns should be used.
 
 **iii. Identifies the name of the list being used in this response:**
 * "pun" and "mpun"
