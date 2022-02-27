@@ -51,9 +51,12 @@ After the percentages are calculated, it results in if and else statements that 
 
 **iii. Identifies the name of the list being used in this response:**
 * "pun" and "mpun"
+
 **iv. Describes what the data contained in the list represent in your program:**
 * The data stored in our lists are sun and moon puns
+
 **v. Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list:**
+
 * If the selected lists were not written in my program, then the puns will randomly come out and will not be categorized as two lists. The sun and moon puns would be mixed up.
 
 **3c. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure:**
