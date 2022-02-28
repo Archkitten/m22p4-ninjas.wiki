@@ -61,7 +61,41 @@ After the percentages are calculated, if and else statements are used to determi
 
 **3c. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure:**
 **The first program code segment must be a student-developed procedure that:**
+
 □ Defines the procedure’s name and return type (if necessary)
+
 □ Contains and uses one or more parameters that have an effect on the functionality of the procedure
+
 □ Implements an algorithm that includes sequencing, selection, and iteration
+
+```
+def calculate(ques):
+    total = 0
+    for i in range(7):
+            total = total + int(ques[i])
+    percentagesun = round((total/ 35)*100)
+    return 
+```
+
+**ii. The second program code segment must show where your student-developed procedure is being called in your program**
+
+```
+ if request.form:
+        for i in range(7):
+            reqformval = "ques" + str(i+1)
+            ques[i] = request.form.get(reqformval)
+            print(ques[i])
+        #calculates percentage moon
+        if ques[0] != "":
+            resultpy = calculate(ques)
+            percentagemoon = 100 - resultpy
+        else:
+            resultpy = 9999
+```
+
+**iii. Describes in general what the identified procedure does and how it contributes to the overall functionality of the program**
+
+* It adds together the responses and divides it and geta a percentage that can be compared and used to see which planet the user is more like
+
+**iv. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.**
 
