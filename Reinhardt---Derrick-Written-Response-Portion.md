@@ -171,6 +171,7 @@ if request.form:
 **iii. Identifies the result of each call**
 
 **First call:**
-* The results for the first call are getting the user inputs from the html
+* The results for the first call are getting the user inputs from the HTML
+
 **Second call:**
 * The second results are the random message from the list (the puns)
