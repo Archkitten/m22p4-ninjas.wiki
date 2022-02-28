@@ -95,7 +95,82 @@ def calculate(ques):
 
 **iii. Describes in general what the identified procedure does and how it contributes to the overall functionality of the program**
 
-* It adds together the responses and divides it and geta a percentage that can be compared and used to see which planet the user is more like
+* It adds together the responses and divides it and gets a percentage that can be compared and used to see which planet the user is more like
 
 **iv. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.**
 
+* The algorithm adds the totals together and then assigns the total to a variable. This variable is then divided by 35 because that is the max number that can be given and this divided total is then multiplied by 100 and rounded to the nearest 1 for the percentage like the sun.
+
+**3d. Provide a written response that does all three of the following:
+
+i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.**
+
+**First call:**
+```
+def sunormoon():
+    # possible messages depending on what you get
+    pun = ["Youre so sunny",
+           "Going to space? Been there, sun that!",
+           "Going to space? Been there, sun that!",
+           "The sun has loads of degrees, but it's never even been to university!"
+           ]
+    mpun = [
+        "What did scientists say when they discovered a skeleton on the surface of the moon? The cow didn't make it.",
+        "What does Buzz Aldrin say when he meets people? I am the second person to land on the moon. Neil before me.",
+        "What does Dwayne Johnson become when he lands on the moon? A moon rock.",
+        "Why was the moon landing fake? Because the moon is still up there. It did not land anywhere."
+    ]
+    msg = "FINISH THE TEST FIRST"
+    ques = []
+```
+
+**Second call:**
+```
+if request.form:
+        for i in range(7):
+            reqformval = "ques" + str(i+1)
+            ques[i] = request.form.get(reqformval)
+            print(ques[i])
+        #calculates percentage moon
+        if ques[0] != "":
+            resultpy = calculate(ques)
+            percentagemoon = 100 - resultpy
+        else:
+            resultpy = 9999
+            #gives message based on whether sun or moon(random item from list)
+        if resultpy > percentagemoon:
+            msg = "You are more like the sun!!!!" + " " + (random.choice(pun))
+        else:
+            msg = "You are more like the moon!!!!" + " " + (random.choice(mpun))
+
+    return render_template("sunormoon.html", result=resultpy, moonp=percentagemoon, mesg=msg)
+```
+* calls resultpy
+
+**Describes what condition(s) is being tested by each call to the procedure Condition(s) tested**
+
+**First call:**
+```
+   if request.form:
+        for i in range(7):
+            reqformval = "ques" + str(i+1)
+            ques[i] = request.form.get(reqformval)
+            print(ques[i])
+```
+* The condition is that there has to be a request form for the variables to be received
+
+**Second call:**
+```
+        if resultpy > percentagemoon:
+            msg = "You are more like the sun!!!!" + " " + (random.choice(pun))
+        else:
+            msg = "You are more like the moon!!!!" + " " + (random.choice(mpun))
+```
+* second condition tested is this where it tests if the moon percentage is less than the sun or not
+
+**iii. Identifies the result of each call**
+
+**First call:**
+* The results for the first call are getting the user inputs from the html
+**Second call:**
+* The second results are the random message from the list (the puns)
