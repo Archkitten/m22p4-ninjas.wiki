@@ -94,6 +94,7 @@ def trivia(category):
         print("Incorrect, moving on")
   return score
 ```
+```
 category = input("Please select a category: Human Space Travel, Unmanned Space Travel, or Solar System\n")
 num = int(input("Please select the number of questions\n"))
 score = trivia(category)
