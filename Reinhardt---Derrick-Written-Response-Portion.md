@@ -101,9 +101,9 @@ def calculate(ques):
 
 * The algorithm adds the totals together and then assigns the total to a variable. This variable is then divided by 35 because that is the max number that can be given and this divided total is then multiplied by 100 and rounded to the nearest 1 for the percentage like the sun.
 
-**3d. Provide a written response that does all three of the following:
+**3d. Provide a written response that does all three of the following:**
 
-i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.**
+**i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.**
 
 **First call:**
 ```
