@@ -230,3 +230,8 @@ else:
         import random
         print(random.choice(list5))
 ```
+
+List: list of possible messages
+algorithm: Adding and dividing for percentage scores
+Function: Function to solve for percentage like the un and return it to be used later
+user input: User will put in their scores and  thoughts on each question.
