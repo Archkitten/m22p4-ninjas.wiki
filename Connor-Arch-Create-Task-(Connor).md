@@ -1,5 +1,4 @@
-[1 min runtime video (temporarily broken)](https://drive.google.com/file/d/1arVUSuu5T2Ki0YowWZS2923QyfuW7tll/view?usp=sharing) \
-[1+ min runtime video](https://drive.google.com/file/d/133athoy0wz14ESAamBjc7DteBIE3sAXi/view?usp=sharing)
+[Connor's Create Task Video](https://www.youtube.com/watch?v=_DVH5kZ3JS8)
 
 My Idea:
 I will create an astronomy trivia quiz. User will input a preferred category and number of questions. The program will keep track of the score and ask the number of questions the user inputs. If the user requests a certain category, all the questions will be from that category. 
