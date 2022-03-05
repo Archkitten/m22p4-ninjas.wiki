@@ -1,3 +1,5 @@
+Question: What can I do with Tech to improve mine or others education?
+
 Technology can be used to better my education and the education of others through the use of online resources such as search browsers and the Internet. Whenever someone has a question or need to do research on a topic, they can look it up on the Internet and the computer usually has an answer. The user may also need to check the website they find for credibility. If the website proves to be credible, then the user can use it to answer any questions they have and research topics they need help understanding.
 
 ![IMG-6804](https://user-images.githubusercontent.com/89278191/156903170-01369f4f-4478-45ae-8db5-a2977e8c2f34.JPG)
