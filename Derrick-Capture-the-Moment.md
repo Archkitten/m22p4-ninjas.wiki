@@ -1,6 +1,6 @@
 **Question: What can I do with Tech to improve mine or others education?**
 
-* Technology can be utilized for a variety of purposes, including entertainment, work, academics, and is an important part of everyone's life. It can improve classroom collaboration and communication by letting each student speak with their teammates in order to collaborate on something, in this case, a team's website. 
+* Technology can be utilized for a variety of purposes and is an important part of everyone's life. It can improve classroom collaboration and communication by letting each student speak with their teammates in order to collaborate on something, in this case, a team's website. 
 
 * Educational technology can:
 - foster collaboration
